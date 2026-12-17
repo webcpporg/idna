@@ -19,7 +19,7 @@ int main() {
 #ifdef WEBCPP_TEST_IDNA_UNEXPECTED_PASS
     // A listed line that passes: the list must lose it.
     as_listed(107, "a reason", true);
-#elif defined(WEBCPP_TEST_IDNA_UNEXPECTED_FAILURE)
+#elifdef WEBCPP_TEST_IDNA_UNEXPECTED_FAILURE
     // A line that fails and is not listed: a new failure.
     as_listed(107, "", false);
 #else

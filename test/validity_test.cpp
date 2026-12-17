@@ -331,8 +331,7 @@ void many_labels_in_linear_time() {
 /** Whether `domain` holds an empty label, which no row's output may be checked for as given: its
     verdict is the DNS lengths', and toUnicode's X4_2 applies to it alone. */
 bool has_empty_label(std::string_view domain) {
-    return domain.empty() || domain.front() == '.' || domain.back() == '.' ||
-           domain.find("..") != std::string_view::npos;
+    return domain.empty() || domain.front() == '.' || domain.back() == '.' || domain.contains("..");
 }
 
 /** `domain` with every letter of each label that starts with "xn--" in uppercase. */
@@ -377,7 +376,7 @@ struct as_given_counts {
     label. */
 bool valid_as_given(std::string_view domain, const idna::options& opts, as_given_counts& counts) {
     const bool valid = idna::is_valid_domain(domain, opts);
-    if (domain.find('.') == std::string_view::npos) {
+    if (!domain.contains('.')) {
         ++counts.labels;
         BOOST_TEST_EQ(idna::is_valid_label(domain, opts), valid);
     }

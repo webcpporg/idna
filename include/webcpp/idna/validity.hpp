@@ -51,7 +51,7 @@ namespace webcpp::idna {
     if (!detail::utf8::is_valid(label)) {
         return error::invalid_utf8;
     }
-    if (label.find('.') != std::string_view::npos) {
+    if (label.contains('.')) {
         return error::disallowed;
     }
     detail::inline_label storage;
