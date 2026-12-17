@@ -1,6 +1,6 @@
 # idna
 
-idna is a header-only library of internationalized domain names for C++20,
+idna is a header-only library of internationalized domain names for C++23,
 one of the libraries of [webcpp](https://github.com/webcpporg/webcpp):
 Punycode (RFC 3492), Unicode's UTS 46 processing, ToASCII and ToUnicode,
 and the validity rules of IDNA2008 (RFC 5890 to 5893), over Unicode 17.0.0

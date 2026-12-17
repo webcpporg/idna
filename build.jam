@@ -4,7 +4,7 @@
 # accompanying file LICENSE_1_0.txt or copy at
 # https://www.boost.org/LICENSE_1_0.txt)
 #
-# idna, IDNA2008 and UTS 46 for C++20. A program uses it through
+# idna, IDNA2008 and UTS 46 for C++23. A program uses it through
 # /webcpp/idna//idna, which adds its headers, Boost's and webcpp's
 # configuration.
 
