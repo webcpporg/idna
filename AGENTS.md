@@ -41,7 +41,7 @@ one.
   `detail` may change freely.
 - **No exceptions in a header.** The headers compile without exceptions,
   which the lint checks; a `noexcept` function reads a `result` it has
-  checked with `unsafe_value()`, since Boost 1.92's `operator*` calls
+  checked with `unsafe_value()`, since Boost 1.93's `operator*` calls
   `value()`, which throws, and clang-tidy's `bugprone-exception-escape` then
   fails the function.
 - **`config.hpp` comes first.** Every public header includes

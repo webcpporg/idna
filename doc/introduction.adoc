@@ -87,10 +87,10 @@ namespace `webcpp::idna`, and Punycode's in `webcpp::idna::punycode`:
 [#idna-requirements]
 === Requirements
 
-* *A {cpp}20 compiler.* idna's tests and examples are built and run on every
+* *A {cpp}23 compiler.* idna's tests and examples are built and run on every
   native lane of webcpp's continuous integration, for wasm32-wasip2 and
   wasm32-wasip3 with the Clang of wasi-sdk, and with Emscripten under Node.
-* *Boost's headers*, 1.92 or newer: Config, System, Core and Assert. Nothing
+* *Boost's headers*, 1.93 or newer: Config, System, Core and Assert. Nothing
   of Boost is built or linked for idna.
 * *webcpp's configuration,*
   link:{webcpp-libs}/config/{webcpp-page}#config-exceptions[config], whose

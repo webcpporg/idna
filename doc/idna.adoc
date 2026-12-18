@@ -14,7 +14,7 @@
 :unicode-version: 17.0.0
 :uts46-revision: 35
 
-idna is a header-only library of internationalized domain names in {cpp}20,
+idna is a header-only library of internationalized domain names in {cpp}23,
 one of the libraries of https://github.com/webcpporg/webcpp[webcpp]:
 Punycode (RFC{nbsp}3492), Unicode's UTS{nbsp}46 processing, to ASCII and to Unicode,
 and the validity rules of IDNA2008 (RFC{nbsp}5890 to 5893), over Unicode
